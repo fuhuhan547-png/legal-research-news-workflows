@@ -221,3 +221,45 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# 本地平台安装元数据（不属于技能本体）
+_user_meta.json
+
+# 实际检索证据数据（只保留 evidence/INDEX.md 模板）
+evidence/*/
+evidence/*.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 密钥与凭证
+.env
+.env.*
+*.key
+*.pem
+*.token
+cookies.json
+secrets/
+credentials/
+
+# 客户与案件资料
+clients/
+cases/
+confidential/
+
+# 临时文件与系统文件
+tmp/
+temp/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+
+# 打包产物
+dist/
+*.zip
