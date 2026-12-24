@@ -4,9 +4,9 @@
 
 ## 技能列表
 
-| 技能 | 状态 | 功能 |
+| 技能 | 版本 | 功能 |
 |---|---|---|
-| `asean-legal-research` | v2.0.0 | 东盟十国 + 东帝汶法律法规、政策、公告及 RCEP 等协定穷尽检索 |
+| [`asean-legal-research`](skills/asean-legal-research/) | v2.5.0 | 东盟十国 + 东帝汶法律法规、政策、公告及 RCEP 等协定穷尽检索 |
 | `china-legal-news` | 筹备中 | 国内法律热点选题与公众号内容工作流 |
 | `vietnam-legal-news` | 筹备中 | 越南法律热点跟踪与公众号内容工作流 |
 
@@ -35,11 +35,17 @@
 - 中国企业从东盟进口货物的原产地规则在哪里查？
 
 ### 目录结构
-asean-legal-research/
+
+```
+skills/asean-legal-research/
 ├── SKILL.md                 # 技能定义与工作流
-├── references/              # 渠道清单、排序规则、检索策略、版本台账
+├── README.md                # 技能说明
+├── LICENSE                  # 技能许可
+├── NOTICE                   # 第三方组件许可声明
+├── references/              # 渠道清单、排序规则、检索策略、版本台账、回归用例
 ├── scripts/                 # 可选的多引擎检索与公众号解析脚本
 └── evidence/INDEX.md        # 检索证据索引模板
+```
 
 ### 安装与使用
 
@@ -57,9 +63,10 @@ asean-legal-research/
 
 ## 许可证
 
-本仓库代码与文档基于 [Apache-2.0](LICENSE) 许可证发布。该许可证不适用于检索到的第三方内容。
+- 仓库根目录的 [Apache-2.0](LICENSE) 许可证仅适用于本 README 等仓库级说明文档；
+- `skills/` 下每个技能以其目录内的 `LICENSE` 为准：`asean-legal-research` 为作者保留部分权利的公开作品许可（允许公开访问、下载及个人学习研究使用，禁止商业使用与公开再分发）；
+- 技能中包含的第三方组件（如多引擎检索脚本）按其原有许可执行，详见 [`skills/asean-legal-research/NOTICE`](skills/asean-legal-research/NOTICE)。
 
-## 更新记录
+## 版本记录
 
-见 `CHANGELOG.md`。
-
+各技能版本与变更记录见技能目录内 `SKILL.md` 末尾的版本记录。
