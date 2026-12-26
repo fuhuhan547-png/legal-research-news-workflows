@@ -1,0 +1,21 @@
+gzh-design-skill（本目录版本 v1.8.4）
+=====================================
+
+本目录内容基于以下开源项目修改，依 GNU AGPL-3.0 第 5 条以同一协议发布：
+
+  项目名称：gzh-design-skill（微信公众号排版技能）
+  上游地址：https://github.com/isjiamu/gzh-design-skill
+  原作者：甲木 (Jiamu) × 摸鱼小李 (Moyu Xiaoli)
+  上游许可：GNU Affero General Public License v3.0
+  协议全文：见本目录 LICENSE（上游原文，含版权声明）
+
+修改说明（2026-12，韩家豪）：
+  - 新增三套法律题材主题：律政深蓝（legal-navy）、法治朱白（legal-crimson）、
+    法典米白（legal-parchment）；
+  - 新增用户排版硬规则（全篇文字纯黑、正文不加粗、阅读信息框位置等）及同步修订的校验脚本；
+  - 调整、补充部分主题组件库、脚本与文档。
+
+许可提示：
+  - 本目录不适用仓库内其他技能使用的 LicenseRef-HanJiahao-Proprietary-1.0；
+  - 再分发本目录或其修改版本时，须保留上述版权与署名声明、附 AGPL-3.0 协议原文，
+    并以 AGPL-3.0（或兼容协议）开源。
